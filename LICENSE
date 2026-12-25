@@ -1,0 +1,203 @@
+ADA Public License 1.0
+Version 1.0, 2026-12-25
+
+This license is a custom license. It is not approved by the Open Source
+Initiative. "ADA" in this license name does not refer to, and is not
+affiliated with, the Ada programming language or its official stewards.
+
+1. Definitions
+
+"Work" means the software source code, documentation, and related files
+distributed under this license.
+
+"Author" means the individual or legal entity that adopts this license for
+the Work by including this complete and unmodified license text with the Work
+(for example, as a file named LICENSE) or by applying the identifier
+SPDX-License-Identifier: LicenseRef-ADA-1.0 to the Work.
+
+"You" means any individual or legal entity exercising rights under this
+license.
+
+"License Text" means the complete text of the ADA Public License 1.0.
+
+"Necessary Patent Claims" means patent claims owned or controlled by the
+Author that are necessarily infringed by the use, reproduction, modification,
+or distribution of the Work as permitted by this license, excluding patent
+claims that would be infringed only by modifications made by You.
+
+2. Waiver of Economic Copyright Rights
+
+To the maximum extent permitted by applicable law, the Author permanently
+waives all economic copyright rights in the Work, including but not limited
+to the rights of reproduction, distribution, communication to the public,
+adaptation, translation, and any other exploitation of the Work.
+
+3. Fallback License
+
+If the waiver in Section 2 is held invalid or unenforceable in any
+jurisdiction, the Author hereby grants You a worldwide, royalty-free,
+non-exclusive, irrevocable license to use, reproduce, modify, merge, publish,
+distribute, sublicense, and sell copies of the Work, for any purpose,
+including commercial purposes and closed-source use.
+
+4. Conditions
+
+This license imposes no field-of-use restriction, no purpose restriction, no
+user-identity restriction, and no commercial restriction.
+
+You are not required to retain any copyright notice or license notice in
+copies or derivative works of the Work.
+
+You may modify, adapt, and create derivative works of the Work freely.
+
+5. Patent Waiver and Non-Assertion
+
+To the maximum extent permitted by applicable law, the Author permanently
+waives all Necessary Patent Claims and covenants not to assert any Necessary
+Patent Claims against any person or entity exercising rights under this
+license.
+
+If the waiver or covenant in this Section 5 is held invalid or unenforceable
+in any jurisdiction, the Author hereby grants You a worldwide, royalty-free,
+non-exclusive, irrevocable patent license under the Necessary Patent Claims
+to use, reproduce, modify, and distribute the Work as permitted by this
+license.
+
+This Section 5 does not grant any rights in trademarks, service marks, or
+trade names.
+
+6. Moral Rights
+
+This license does not alter any moral rights that the Author retains under
+applicable law and that cannot be waived or transferred. This license does
+not make attribution or integrity of the Work a condition of the rights
+granted in Sections 2 and 3.
+
+7. Integrity of License Text
+
+The License Text must be copied and distributed verbatim and in full. You may
+not modify, shorten, replace the name of, or add terms to the License Text.
+Any modified text may not be called or represented as the ADA Public License
+1.0.
+
+This Section 7 restricts the License Text only and does not restrict your
+right to modify the Work under Sections 3 and 4.
+
+Translations of the License Text are for reference only and do not replace
+the English text. In case of conflict, the English text controls.
+
+8. Disclaimer of Warranty
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. THE AUTHOR MAKES NO
+WARRANTY THAT THE WORK WILL MEET YOUR REQUIREMENTS OR THAT ITS USE WILL BE
+UNINTERRUPTED OR ERROR-FREE.
+
+9. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE AUTHOR SHALL NOT BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES ARISING OUT OF OR IN CONNECTION WITH THE WORK OR THIS
+LICENSE, WHETHER IN CONTRACT, TORT, OR OTHERWISE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGES.
+
+10. Distribution and Severability
+
+You may distribute copies of the License Text with the Work. The License Text
+itself may be freely copied and distributed only in its complete and
+unmodified form.
+
+If any provision of this license is held invalid or unenforceable, the
+remaining provisions shall remain in full force and effect, and the invalid
+or unenforceable provision shall be interpreted to give effect to the
+Author's intent to the maximum extent permitted by law.
+============================================================
+中文参考译本
+============================================================
+ADA 公共许可证 1.0
+版本 1.0，2026-12-25
+
+本许可证为自定义许可证，未经开放源代码促进会（OSI）认证。本许可证名称中的
+“ADA”不指代 Ada 编程语言，也与该语言的官方管理机构无关。
+
+1. 定义
+
+“作品”指依据本许可证分发的软件源代码、文档及相关文件。
+
+“作者”指通过以下方式将本许可证适用于作品的个人或法律实体：随作品附带本
+许可证完整且未经修改的文本（例如作为名为 LICENSE 的文件），或在作品中
+标注 SPDX-License-Identifier: LicenseRef-ADA-1.0。
+
+“你”指依据本许可证行使权利的任何个人或法律实体。
+
+“许可证文本”指 ADA 公共许可证 1.0 的完整文本。
+
+“必要专利权利要求”指作者拥有或控制的、为按照本许可证使用、复制、修改或
+分发作品所必然侵犯的专利权利要求，但不包括仅因你作出的修改而侵犯的专利
+权利要求。
+
+2. 著作财产权放弃
+
+在适用法律允许的最大范围内，作者永久放弃对作品享有的全部著作财产权，
+包括但不限于复制权、发行权、信息网络传播权、改编权、翻译权以及以其他
+方式利用作品的权利。
+
+3. 后备许可
+
+若第 2 条的放弃在任何司法辖区被认定无效或不可执行，作者在此授予你一项
+全球范围、免费、非独占、不可撤销的许可，允许你以任何目的使用、复制、
+修改、合并、发布、分发、再许可及销售作品的副本，包括商业目的和闭源使用。
+
+4. 条件
+
+本许可证不附加任何领域限制、用途限制、使用者身份限制或商业限制。
+
+你不必在作品的副本或衍生作品中保留任何版权声明或许可声明。
+
+你可以自由修改、改编作品并创作衍生作品。
+
+5. 专利放弃与不主张承诺
+
+在适用法律允许的最大范围内，作者永久放弃全部必要专利权利要求，并承诺
+不针对任何依据本许可证行使权利的个人或实体主张任何必要专利权利要求。
+
+若第 5 条的放弃或承诺在任何司法辖区被认定无效或不可执行，作者在此授予你
+一项全球范围、免费、非独占、不可撤销的专利许可，允许你依据本许可证使用、
+复制、修改和分发作品。
+
+第 5 条不授予任何商标、服务标记或商号权利。
+
+6. 人身权
+
+本许可证不改变作者依据适用法律享有且不可放弃或不可转让的人身权。本许可证
+不将作品的署名或完整性作为第 2 条和第 3 条所授予权利的条件。
+
+7. 许可证文本完整性
+
+许可证文本必须原样、完整地复制和分发。不得修改、删节、替换许可证名称或
+增补条款。任何修改后的文本不得再被称为或声称为 ADA 公共许可证 1.0。
+
+本条仅限制许可证文本本身，不限制你依据第 3 条和第 4 条修改作品的权利。
+
+许可证文本的中文译本仅供参考，不替代英文文本。如有冲突，以英文文本为准。
+
+8. 担保免责
+
+作品按“原样”提供，不附带任何明示或默示担保，包括但不限于适销性、特定
+用途适用性和非侵权担保。作者不保证作品能满足你的要求，也不保证其使用不会
+中断或没有错误。
+
+9. 责任限制
+
+在适用法律允许的最大范围内，作者不对因作品或本许可证产生的任何直接、
+间接、偶然、特殊、惩戒性或后果性损害承担责任，无论基于合同、侵权或其他
+理论，即使已被告知发生此类损害的可能性。
+
+10. 分发与可分割性
+
+你可以随作品分发许可证文本的副本。许可证文本本身仅在完整且未经修改的
+情况下可自由复制和分发。
+
+若本许可证任何条款被认定无效或不可执行，其余条款仍完全有效；该无效或
+不可执行条款应在法律允许的最大范围内解释为实现作者意图。
